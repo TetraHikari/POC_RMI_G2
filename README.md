@@ -34,7 +34,7 @@ More in [architecture/](architecture/README.md) — including the deployment dia
 docs/           Guides (sei-guide.md — how to read SEI, EN/TH) and UI screenshots
 architecture/   Tech stack + deployment diagram (tech-stack.drawio — open in draw.io)
 notebooks/      Prototyping notebooks (YOLO detection + pose → footfall / dwell / facing)
-schema/         PostgreSQL schema.sql, seed.sql and ER diagram (er-diagram.drawio)
+schema/         PostgreSQL schema (one table: shopper_screen_events)
 web/            Next.js dashboard (currently on mock data)
 ```
 
